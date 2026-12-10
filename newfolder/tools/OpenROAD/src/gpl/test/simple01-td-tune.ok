@@ -1,0 +1,101 @@
+[INFO ODB-0222] Reading LEF file: ./nangate45.lef
+[INFO ODB-0223]     Created 22 technology layers
+[INFO ODB-0224]     Created 27 technology vias
+[INFO ODB-0225]     Created 134 library cells
+[INFO ODB-0226] Finished LEF file:  ./nangate45.lef
+[INFO ODB-0128] Design: gcd
+[INFO ODB-0130]     Created 54 pins.
+[INFO ODB-0131]     Created 286 components and 1624 component-terminals.
+[INFO ODB-0133]     Created 356 nets and 1052 connections.
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: 380 2800
+[INFO GPL-0004] CoreAreaLxLy: 0 0
+[INFO GPL-0005] CoreAreaUxUy: 61940 61600
+[INFO GPL-0006] NumInstances: 286
+[INFO GPL-0007] NumPlaceInstances: 286
+[INFO GPL-0008] NumFixedInstances: 0
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 356
+[INFO GPL-0011] NumPins: 1106
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 61940 61600
+[INFO GPL-0014] CoreAreaLxLy: 0 0
+[INFO GPL-0015] CoreAreaUxUy: 61940 61600
+[INFO GPL-0016] CoreArea: 3815504000
+[INFO GPL-0017] NonPlaceInstsArea: 0
+[INFO GPL-0018] PlaceInstsArea: 2213120000
+[INFO GPL-0019] Util(%): 58.00
+[INFO GPL-0020] StdInstsArea: 2213120000
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00000011 HPWL: 5614340
+[InitialPlace]  Iter: 2 CG residual: 0.00000011 HPWL: 4984546
+[InitialPlace]  Iter: 3 CG residual: 0.00000010 HPWL: 4974780
+[InitialPlace]  Iter: 4 CG residual: 0.00000010 HPWL: 4982232
+[InitialPlace]  Iter: 5 CG residual: 0.00000009 HPWL: 4985753
+[INFO GPL-0031] FillerInit: NumGCells: 349
+[INFO GPL-0032] FillerInit: NumGNets: 356
+[INFO GPL-0033] FillerInit: NumGPins: 1106
+[INFO GPL-0023] TargetDensity: 0.70
+[INFO GPL-0024] AveragePlaceInstArea: 7738181
+[INFO GPL-0025] IdealBinArea: 11054544
+[INFO GPL-0026] IdealBinCnt: 345
+[INFO GPL-0027] TotalBinArea: 3815504000
+[INFO GPL-0028] BinCnt: 16 16
+[INFO GPL-0029] BinSize: 3872 3850
+[INFO GPL-0030] NumBins: 256
+[NesterovSolve] Iter: 1 overflow: 0.822669 HPWL: 3569603
+[INFO GPL-0100] worst slack 1.39e-09
+[INFO GPL-0103] Weighted 36 nets.
+[NesterovSolve] Iter: 10 overflow: 0.746231 HPWL: 4631869
+[NesterovSolve] Iter: 20 overflow: 0.750382 HPWL: 4739930
+[NesterovSolve] Iter: 30 overflow: 0.760567 HPWL: 4634542
+[NesterovSolve] Iter: 40 overflow: 0.769002 HPWL: 4575706
+[NesterovSolve] Iter: 50 overflow: 0.76273 HPWL: 4511884
+[NesterovSolve] Iter: 60 overflow: 0.764294 HPWL: 4488147
+[NesterovSolve] Iter: 70 overflow: 0.765131 HPWL: 4481130
+[NesterovSolve] Iter: 80 overflow: 0.764664 HPWL: 4487376
+[NesterovSolve] Iter: 90 overflow: 0.763953 HPWL: 4496546
+[NesterovSolve] Iter: 100 overflow: 0.763879 HPWL: 4509536
+[NesterovSolve] Iter: 110 overflow: 0.764694 HPWL: 4517219
+[NesterovSolve] Iter: 120 overflow: 0.765701 HPWL: 4518422
+[NesterovSolve] Iter: 130 overflow: 0.764482 HPWL: 4516941
+[NesterovSolve] Iter: 140 overflow: 0.762213 HPWL: 4517964
+[NesterovSolve] Iter: 150 overflow: 0.760469 HPWL: 4525789
+[NesterovSolve] Iter: 160 overflow: 0.758599 HPWL: 4543906
+[NesterovSolve] Iter: 170 overflow: 0.755409 HPWL: 4576410
+[NesterovSolve] Iter: 180 overflow: 0.750918 HPWL: 4627020
+[NesterovSolve] Iter: 190 overflow: 0.741107 HPWL: 4704128
+[NesterovSolve] Iter: 200 overflow: 0.729702 HPWL: 4804818
+[NesterovSolve] Iter: 210 overflow: 0.708349 HPWL: 4929744
+[INFO GPL-0100] worst slack 1.39e-09
+[INFO GPL-0103] Weighted 36 nets.
+[NesterovSolve] Iter: 220 overflow: 0.674261 HPWL: 4574328
+[NesterovSolve] Iter: 230 overflow: 0.630999 HPWL: 4838309
+[INFO GPL-0100] worst slack 1.39e-09
+[INFO GPL-0103] Weighted 35 nets.
+[NesterovSolve] Iter: 240 overflow: 0.585884 HPWL: 4938649
+[NesterovSolve] Iter: 250 overflow: 0.54638 HPWL: 5114207
+[NesterovSolve] Iter: 260 overflow: 0.504293 HPWL: 5215827
+[INFO GPL-0100] worst slack 1.39e-09
+[INFO GPL-0103] Weighted 36 nets.
+[NesterovSolve] Iter: 270 overflow: 0.451007 HPWL: 5373926
+[NesterovSolve] Iter: 280 overflow: 0.395215 HPWL: 5489216
+[INFO GPL-0100] worst slack 1.39e-09
+[INFO GPL-0103] Weighted 36 nets.
+[NesterovSolve] Iter: 290 overflow: 0.356911 HPWL: 5626260
+[NesterovSolve] Iter: 300 overflow: 0.305711 HPWL: 5665100
+[INFO GPL-0100] worst slack 1.39e-09
+[INFO GPL-0103] Weighted 36 nets.
+[NesterovSolve] Iter: 310 overflow: 0.304333 HPWL: 5709664
+[NesterovSolve] Iter: 320 overflow: 0.265168 HPWL: 5758044
+[NesterovSolve] Iter: 330 overflow: 0.234602 HPWL: 5753379
+[NesterovSolve] Iter: 340 overflow: 0.196393 HPWL: 5744874
+[INFO GPL-0100] worst slack 1.38e-09
+[INFO GPL-0103] Weighted 36 nets.
+[NesterovSolve] Iter: 350 overflow: 0.16924 HPWL: 5753228
+[NesterovSolve] Iter: 360 overflow: 0.145946 HPWL: 5761051
+[NesterovSolve] Iter: 370 overflow: 0.132452 HPWL: 5765362
+[NesterovSolve] Iter: 380 overflow: 0.11245 HPWL: 5776528
+[NesterovSolve] Finished with Overflow: 0.098912
+worst slack 1.37
+No differences found.
