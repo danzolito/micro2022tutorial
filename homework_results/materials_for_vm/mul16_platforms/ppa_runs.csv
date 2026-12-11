@@ -1,0 +1,6 @@
+run_id,design,platform,period_ns,target_mhz,setup_slack_ns,hold_slack_ns,estimated_fmax_mhz,stdcell_area_um2,total_power_w,place_density
+mul16_1p4ns_sweep_6Kcban,mul16,nangate45,1.40000,714.285714,0.09000,0.13000,763.358779,1991.8080,0.0007400,0.50
+mul16_platforms_TjfaaX_6.5ns_density0.60,mul16,sky130hd,6.50000,153.846154,0.82000,0.57000,176.056338,9932.0254,0.0023100,0.60
+mul16_platforms_TjfaaX_800ps_density0.71,mul16,asap7,0.80000,1250.000000,0.17967,0.06480,1612.045202,134.8796,0.0010500,0.71
+mul16_refine_8tuBJU_5.8ns,mul16,sky130hd,5.80000,172.413793,0.14000,0.55000,176.678445,9938.2812,0.0025800,0.60
+mul16_refine_8tuBJU_650ps,mul16,asap7,0.65000,1538.461538,0.06613,0.06403,1712.710021,139.9826,0.0010500,0.71
