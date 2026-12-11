@@ -1,0 +1,4 @@
+run_id,design,platform,period_ns,target_mhz,setup_slack_ns,hold_slack_ns,estimated_fmax_mhz,stdcell_area_um2,total_power_w
+ex4_alu_close_z3AamJ_5.6ns,alu,nangate45,5.60000,178.571429,0.14000,1.12000,183.150183,2118.9561,0.0002140
+ex4_alu_close_z3AamJ_25ns,alu,sky130hd,25.00000,40.000000,0.42000,5.02000,40.683483,10750.3105,0.0002790
+ex4_alu_refine_mtefMU_3000ps,alu,asap7,3.00000,333.333333,0.24165,0.57549,362.535574,155.2916,0.0001040
