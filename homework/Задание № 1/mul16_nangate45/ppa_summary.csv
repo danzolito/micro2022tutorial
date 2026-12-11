@@ -1,0 +1,6 @@
+run_id,design,platform,period_ns,target_mhz,setup_slack_ns,hold_slack_ns,estimated_fmax_mhz,stdcell_area_um2,total_power_w
+mul16_eNQrOn_7ns,mul16,nangate45,7,142.857143,5.4200,0.13,632.911392,1991.8080,0.000181
+mul16_2p0ns_sweep_6Kcban,mul16,nangate45,2.0,500.000000,0.7000,0.13,769.230769,1994.4680,0.000531
+mul16_1p6ns_sweep_6Kcban,mul16,nangate45,1.6,625.000000,0.3000,0.13,769.230769,1991.8080,0.000655
+mul16_1p4ns_sweep_6Kcban,mul16,nangate45,1.4,714.285714,0.0900,0.13,763.358779,1991.8080,0.000740
+mul16_1p2ns_sweep_6Kcban,mul16,nangate45,1.2,833.333333,-0.0500,0.13,800.000000,2127.7339,0.000912
