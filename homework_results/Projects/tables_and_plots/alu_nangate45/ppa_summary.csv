@@ -1,0 +1,6 @@
+run_id,design,platform,period_ns,target_mhz,setup_slack_ns,hold_slack_ns,estimated_fmax_mhz,stdcell_area_um2,total_power_w
+alu_7ns_20261210_100052,alu,nangate45,7,142.857143,1.5900,1.40,184.842884,2034.1021,0.000165
+alu_6ns_alu_sweep_wm7t6J,alu,nangate45,6,166.666667,0.7700,1.20,191.204589,2037.0280,0.000184
+alu_5ns_alu_sweep_wm7t6J,alu,nangate45,5,200.000000,0.0400,1.00,201.612903,2032.5060,0.000209
+alu_4ns_alu_sweep_wm7t6J,alu,nangate45,4,250.000000,-0.3700,0.80,228.832952,2201.9480,0.000272
+alu_3ns_alu_sweep_wm7t6J,alu,nangate45,3,333.333333,-1.1600,0.60,240.384615,2263.9260,0.000353

@@ -1,0 +1,29 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: 460 2720
+[INFO GPL-0004] CoreAreaLxLy: 1380 2720
+[INFO GPL-0005] CoreAreaUxUy: 145820 144160
+[INFO GPL-0006] NumInstances: 1306
+[INFO GPL-0007] NumPlaceInstances: 1036
+[INFO GPL-0008] NumFixedInstances: 270
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 1357
+[INFO GPL-0011] NumPins: 3273
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 146830 146830
+[INFO GPL-0014] CoreAreaLxLy: 1380 2720
+[INFO GPL-0015] CoreAreaUxUy: 145820 144160
+[INFO GPL-0016] CoreArea: 20429593600
+[INFO GPL-0017] NonPlaceInstsArea: 337824000
+[INFO GPL-0018] PlaceInstsArea: 11791308800
+[INFO GPL-0019] Util(%): 58.69
+[INFO GPL-0020] StdInstsArea: 11791308800
+[INFO GPL-0021] MacroInstsArea: 0
+[ERROR GPL-0302] Use a higher -density or re-floorplan with a larger core area.
+Given target density: 0.50
+Suggested target density: 0.59
+Error: global_place_skip_io.tcl, 30 GPL-0302
+Command exited with non-zero status 1
+Elapsed time: 0:00.36[h:]min:sec. CPU time: user 0.28 sys 0.02 (86%). Peak memory: 103300KB.
